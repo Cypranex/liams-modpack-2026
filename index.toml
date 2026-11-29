@@ -5,6 +5,10 @@ file = "AGENTS.md"
 hash = "4d81c2aff4c9475f690dd56d0da0e598fb73174da58434b224ea683b1bf6c705"
 
 [[files]]
+file = "STEAM-DECK.md"
+hash = "00cf16ad5a1d8b49bf3e35ca9009960891978406a3d9157f3eb7b5a7d60bb18b"
+
+[[files]]
 file = "config/aeronauticswinds-client.toml"
 hash = "84dcac81e2050057af649fda6e9c2a0714f4a57c01dd02e72ecb4d5dfe9ef168"
 
@@ -287,6 +291,18 @@ hash = "93e6db1672e3a55fd77265c85a394a691a3206c7a49637fa42dc5b9853f51f86"
 [[files]]
 file = "config/paxi/resourcepacks/Field-Guide-Mobs-Plants-Resources.zip"
 hash = "9dc76032464a43cf54736011150cf19f82f6d62bd6adc5287244dc52ac8ca6cc"
+
+[[files]]
+file = "config/paxi/resourcepacks/Steam Deck Controls/assets/controlify/controllers/default_bind/default.json"
+hash = "3d9db85f21b7d66c1f79a513bf88d4dcb5a456133e06009f1a2b189c33133e18"
+
+[[files]]
+file = "config/paxi/resourcepacks/Steam Deck Controls/assets/controlify/controllers/default_config/default.json"
+hash = "77fed08ddb6f6dc2177987ef9f9d53b725b9f620d818e73302c8f4fe9ab069b0"
+
+[[files]]
+file = "config/paxi/resourcepacks/Steam Deck Controls/pack.mcmeta"
+hash = "614d200e89e62f01e14408ca8af21d19ba674e8f04b23d75792656f2b24ac12b"
 
 [[files]]
 file = "config/paxi/resourcepacks/fluid-foolish.pw.toml"
@@ -4817,6 +4833,11 @@ metafile = true
 [[files]]
 file = "mods/contraption-lights.pw.toml"
 hash = "43776164891cfe7206bbb2a2d67afd80c22127b649c05e9642a4ad56a097b8fc"
+metafile = true
+
+[[files]]
+file = "mods/controlify.pw.toml"
+hash = "e753411e53ae58f46754b5ef60e70af81a9ec6b5e31f99c47777cc59fbbc5fe4"
 metafile = true
 
 [[files]]
