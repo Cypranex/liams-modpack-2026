@@ -8,20 +8,30 @@ ORIGINAL_BRANCH=$(git branch --show-current)
 
 # Ensure local main is fully up to date
 echo "Updating main..."
+git fetch --prune origin
 git checkout main
-git pull --ff-only origin main
+git merge --ff-only origin/main
 
-for BRANCH in "max-graphics" "max-performance"; do
+# Update max-performance before steam-deck, which inherits its handheld-friendly defaults.
+for BRANCH in "max-graphics" "max-performance" "steam-deck"; do
     echo -e "\n========================================"
     echo "Updating $BRANCH"
     echo "========================================"
     
     git checkout "$BRANCH"
-    git pull --ff-only origin "$BRANCH"
-    
-    # Merge main without opening an editor
-    echo "Merging main into $BRANCH..."
-    git merge main --no-edit
+    BASE_BRANCH=main
+    if [[ "$BRANCH" == steam-deck ]]; then
+        BASE_BRANCH=max-performance
+    fi
+
+    # Allow the first push of an existing local steam-deck branch.
+    if [[ "$BRANCH" != steam-deck ]] || git show-ref --verify --quiet refs/remotes/origin/steam-deck; then
+        git merge --ff-only "origin/$BRANCH"
+    fi
+
+    # Keep the generated TOML from this branch during the merge, then regenerate it.
+    echo "Merging $BASE_BRANCH into $BRANCH..."
+    git -c merge.ours.driver=true merge "$BASE_BRANCH" --no-edit
     
     # Refresh packwiz metadata
     echo "Refreshing packwiz..."
@@ -33,7 +43,7 @@ for BRANCH in "max-graphics" "max-performance"; do
     # Commit the refreshed files only if they actually changed
     if ! git diff --cached --quiet; then
         echo "Committing updated hashes..."
-        git commit -m "chore: auto-refresh packwiz after merging main"
+        git commit -m "chore: auto-refresh packwiz after merging $BASE_BRANCH"
     else
         echo "No TOML changes detected after refresh."
     fi
@@ -52,7 +62,7 @@ git checkout local-admin
 
 # Merge max-graphics without opening an editor
 echo "Merging max-graphics into local-admin..."
-git merge max-graphics --no-edit
+git -c merge.ours.driver=true merge max-graphics --no-edit
 
 # Refresh packwiz metadata
 echo "Refreshing packwiz..."
@@ -79,7 +89,7 @@ echo "========================================"
 git checkout local-admin-2
 
 echo "Merging main into local-admin-2..."
-git merge main --no-edit
+git -c merge.ours.driver=true merge main --no-edit
 
 echo "Refreshing packwiz..."
 packwiz refresh
