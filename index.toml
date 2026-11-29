@@ -6,7 +6,7 @@ hash = "4d81c2aff4c9475f690dd56d0da0e598fb73174da58434b224ea683b1bf6c705"
 
 [[files]]
 file = "STEAM-DECK.md"
-hash = "a012eb50a08ca07c94717b9a67bfb9151a7f334138eae1d2db162363c6222277"
+hash = "9302ed73940a91f8b3d08a21fafa106baaae2719711bb2fdcfddcfc0d851c0bb"
 
 [[files]]
 file = "config/aeronauticswinds-client.toml"
@@ -294,11 +294,11 @@ hash = "9dc76032464a43cf54736011150cf19f82f6d62bd6adc5287244dc52ac8ca6cc"
 
 [[files]]
 file = "config/paxi/resourcepacks/Steam Deck Controls/assets/controlify/controllers/default_bind/default.json"
-hash = "3d9db85f21b7d66c1f79a513bf88d4dcb5a456133e06009f1a2b189c33133e18"
+hash = "4691a279f307ba18908d71975a7da37643c9e6033d65d77a2412d0999319d89a"
 
 [[files]]
 file = "config/paxi/resourcepacks/Steam Deck Controls/assets/controlify/controllers/default_config/default.json"
-hash = "77fed08ddb6f6dc2177987ef9f9d53b725b9f620d818e73302c8f4fe9ab069b0"
+hash = "3d80b151767ec37ff9f013e90f382add80e0b37a10f6715ae042a834b765147c"
 
 [[files]]
 file = "config/paxi/resourcepacks/Steam Deck Controls/pack.mcmeta"

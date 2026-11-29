@@ -2,14 +2,14 @@
   "input": {
     "radial_menu": {
       "actions": [
-        "fabric-key-binding-api-v1:accessories.key.open_accessories_screen",
-        "fabric-key-binding-api-v1:key.irons_spellbooks.spell_wheel_toggle",
-        "fabric-key-binding-api-v1:key.map_atlases.place_pin",
+        "fabric-key-binding-api-v1:key.astikorcartsredux.action",
+        "fabric-key-binding-api-v1:key.astikorcartsredux.slow",
         "controlify:take_screenshot",
         "controlify:pick_block",
         "controlify:change_perspective",
         "controlify:open_chat",
-        "controlify:show_player_list"
+        "controlify:show_player_list",
+        "controlify:toggle_hud_visibility"
       ],
       "button_focus_timeout_ticks": 8
     }

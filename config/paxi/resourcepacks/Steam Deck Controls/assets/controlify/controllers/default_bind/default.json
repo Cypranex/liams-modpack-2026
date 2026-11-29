@@ -5,11 +5,8 @@
     "controlify:change_perspective": { "type": "empty" },
     "controlify:open_chat": { "type": "empty" },
     "controlify:pick_block": { "type": "empty" },
-    "fabric-key-binding-api-v1:key.map_atlases.open_minimap": {
+    "fabric-key-binding-api-v1:accessories.key.open_accessories_screen": {
       "button": "controlify:button/back"
-    },
-    "fabric-key-binding-api-v1:key.irons_spellbooks.spellbook_cast": {
-      "button": "controlify:button/dpad_left"
     }
   }
 }
