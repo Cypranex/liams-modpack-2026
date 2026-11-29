@@ -6,9 +6,8 @@ shortcut should send gamepad buttons, triggers and sticks. Turn off any
 keyboard or mouse mappings on those controls, trackpads or gyro so one input
 cannot act as both a keyboard shortcut and a controller button.
 
-On first launch, accept Controlify's SDL native download if prompted. In
-**Options → Controls → Controller Settings**, select the gamepad Steam exposes
-if it is not already selected. Controlify 3.0.1 LTS uses Steam Input's emulated
+In **Options → Controls → Controller Settings**, select the gamepad Steam
+exposes if it is not already selected. Controlify 3.0.1 LTS uses Steam Input's emulated
 gamepad on Deck. The enhanced Deck driver is disabled in this release. The
 layout uses the standard buttons and sticks, with the rear buttons, trackpads
 and gyro left unused. For text entry, use the Steam Deck keyboard
