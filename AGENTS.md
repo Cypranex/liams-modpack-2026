@@ -633,7 +633,26 @@ Keep gameplay settings in `config/aeronauticswinds-common.toml` and visuals in
 `config/aeronauticswinds-client.toml`. Streams Reflowing owns river generation
 and currents. Atmospherics draws the ocean waves and ship wakes.
 
-Use Sodium 0.8.13 and Sodium Extra 0.9.5 with Ecliptic Seasons 0.15.6.
-Sodium 0.8.14-beta.2 reaches the title screen but fails Ecliptic's required
-foliage-color injection when loading a world. Check a disposable world before
-accepting a new rendering-provider pair.
+The November 25 test used Sodium 0.8.13 and Sodium Extra 0.9.5 with Ecliptic
+Seasons 0.15.6. Sodium 0.8.14-beta.2 reached the title screen but failed
+Ecliptic's required foliage-color injection on world load. Check a disposable
+world for rendering-provider changes even if client startup passes.
+
+## Compat launch pins (2026-12-04)
+
+Torch Compatibility 1.0.7 and Flimsy Wall Lanterns 1.0.8 pin Amendments
+1.21-2.3.4. Keep the existing Flimsy Torch tags and the saved lantern block
+state. Storage Weight Compatibility 1.2.3 pins Create: Connected 1.3.4 and
+Moonlight 1.21.1-3.9.2. Create: Sky Rain Compatibility 1.1.1 pins Ecliptic
+Seasons 0.15.6.0.1. Retain its local storm fallback for untracked biomes.
+
+Ragdoll Portal Compatibility 1.0.2 and Ragdoll Ocean Revival Compatibility
+1.1.2 pin Immersive Portals Revamped 2.10.4. The ocean companion now checks
+active Rapier bodies through Sable's pipeline. Keep exact dependency ranges
+and required Mixins. Install one jar per companion ID.
+
+Sodium 0.8.14-beta.3 requires Veil 4.3.3 or newer. Sable 2.0.6 bundles Veil
+4.3.2, which still blocks the pack client. Standalone Veil 4.5.2 cleared the
+loader error in a disposable client. In-world rendering still needs
+verification. Immersive Portals flags Distant Horizons 3.4.0 as outside its
+tested range, and SSRD disables the missing projection and fade hooks.

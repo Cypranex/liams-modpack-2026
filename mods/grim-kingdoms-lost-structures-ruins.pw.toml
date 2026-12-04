@@ -1,13 +1,13 @@
 name = "Grim kingdoms: Lost structures & ruins"
-filename = "grim-kingdoms-lost-structures-ruins-2.0.3.jar"
+filename = "grim-kingdoms-lost-structures-ruins-2.0.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/f4d4E9De/versions/2HwCrjkl/grim-kingdoms-lost-structures-ruins-2.0.3.jar"
+url = "https://cdn.modrinth.com/data/f4d4E9De/versions/IVUpPvw2/grim-kingdoms-lost-structures-ruins-2.0.4.jar"
 hash-format = "sha512"
-hash = "441e23bac567a6af3051bb97029c775646bf7c1f3b31741975bb4e25abfa488a6271e3036d6d0f3921ce7c92461e2cfd9afc74a0d9fd1a93d86d816b326e2f00"
+hash = "f96f31e13cfe194ba25b580b0ac81dc2e33c1c1b80af6cc118dac725e701fd289337c7b0b87d351f82233d4592dd8cff334ada0c64f99c307b39bd401ae7b00f"
 
 [update]
 [update.modrinth]
 mod-id = "f4d4E9De"
-version = "2HwCrjkl"
+version = "IVUpPvw2"
